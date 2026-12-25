@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ПЕРЕКУП — онлайн-игра</title>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>ПЕРЕКУП</h1>
+<main id="app">Загрузка…</main>
+<section id="social" hidden><h2>Стол</h2>
+<div class="row"><button id="talk">🎙️ Сесть за стол (голос)</button><button id="mute" hidden>Выключить микрофон</button></div><p id="who"></p>
+<div id="chat"></div><div class="row" id="react"><button>😂</button><button>👍</button><button>🔥</button><button>😡</button><button>🤝</button></div>
+<div class="row"><input id="text" placeholder="Сообщение" maxlength="200"><button id="send">Отправить</button></div></section>
+<div id="msg" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

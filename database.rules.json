@@ -1,0 +1,1 @@
+{ "rules": { "chats": { "$code": { ".read": "auth != null", ".write": "auth != null" } }, "voice": { "$code": { ".read": "auth != null", ".write": "auth != null" } }, "records": { ".read": "auth != null", "$uid": { ".write": "auth.uid === $uid" } }, "rooms": { "$code": { ".read": "auth != null", ".write": "auth != null" } } } }
